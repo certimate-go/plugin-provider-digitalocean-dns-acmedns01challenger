@@ -1,4 +1,8 @@
 {
   "plugin.digitalocean-dns.name": "DigitalOcean",
-  "plugin.digitalocean-dns.description": "通过 DigitalOcean 完成 ACME DNS-01 验证。"
+  "plugin.digitalocean-dns.description": "通过 DigitalOcean 完成 ACME DNS-01 验证。",
+  "plugin.digitalocean-dns.access.name": "DigitalOcean",
+  "plugin.digitalocean-dns.access.accessToken.label": "DigitalOcean Access Token",
+  "plugin.digitalocean-dns.access.accessToken.placeholder": "请输入 DigitalOcean Access Token",
+  "plugin.digitalocean-dns.access.accessToken.tooltip": "这是什么？请参阅 <a href=\"https://docs.digitalocean.com/reference/api/create-personal-access-token/\" target=\"_blank\">https://docs.digitalocean.com/reference/api/create-personal-access-token/</a>"
 }

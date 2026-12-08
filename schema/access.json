@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "digitalocean",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessToken",
+        "valueType": "secret",
+        "labelKey": "plugin.digitalocean-dns.access.accessToken.label",
+        "placeholderKey": "plugin.digitalocean-dns.access.accessToken.placeholder",
+        "tooltipKey": "plugin.digitalocean-dns.access.accessToken.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      }
+    ]
+  }
+}
