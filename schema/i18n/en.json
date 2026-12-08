@@ -1,4 +1,8 @@
 {
   "plugin.digitalocean-dns.name": "DigitalOcean",
-  "plugin.digitalocean-dns.description": "ACME DNS-01 via DigitalOcean."
+  "plugin.digitalocean-dns.description": "ACME DNS-01 via DigitalOcean.",
+  "plugin.digitalocean-dns.access.name": "DigitalOcean",
+  "plugin.digitalocean-dns.access.accessToken.label": "DigitalOcean access token",
+  "plugin.digitalocean-dns.access.accessToken.placeholder": "Please enter DigitalOcean access token",
+  "plugin.digitalocean-dns.access.accessToken.tooltip": "For more information, see <a href=\"https://docs.digitalocean.com/reference/api/create-personal-access-token/\" target=\"_blank\">https://docs.digitalocean.com/reference/api/create-personal-access-token/</a>"
 }
